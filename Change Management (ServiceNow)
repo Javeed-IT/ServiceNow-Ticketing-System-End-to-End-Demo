@@ -1,0 +1,31 @@
+# Change Management (ServiceNow)
+
+**Purpose:** Provide a controlled process for implementing planned changes safely (patches, config changes, etc.).
+
+---
+
+### Example Change
+- **Change Request:** Apply Exchange security patch – May 2025  
+- **Type:** Normal Change  
+- **Risk / Impact:** Medium  
+- **Approvals:** Change Manager, CAB  
+- **Tasks:** Implement patch, Validate mailbox  
+- **Review:** Post Implementation Review completed  
+
+---
+
+### Steps Performed
+1. Created a new Change Request (with justification, backout, test plan).  
+2. Added Approvers (Change Manager / CAB).  
+3. Created Change Tasks and assigned to Implementers.  
+4. Used Flow Designer for automated approval + task creation.  
+5. Implemented change, completed PIR, and closed the request.  
+
+---
+
+### Screenshots
+- `change_request.png`  
+- `approvals.png`  
+- `change_tasks.png`  
+- `flow_designer.png`  
+- `pir_notes.png`  
